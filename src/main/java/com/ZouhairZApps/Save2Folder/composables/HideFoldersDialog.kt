@@ -63,7 +63,7 @@ fun HideFoldersDialog(
 ) {
     val dialogAnim = rememberDialogAnimation()
     val contentAnim = rememberContentAnimation(
-        trigger = true,      // if you ever need to re-run, flip a token boolean
+        trigger = true,      // if you ever need to re-runed, flip a token boolean
         delayMillis = 100L
     )
     var selectedFolders by remember { mutableStateOf<Set<Uri>>(emptySet()) }
