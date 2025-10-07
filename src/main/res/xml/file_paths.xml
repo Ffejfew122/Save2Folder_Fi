@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- For folders created with your "Add Folder" feature -->
+    <external-path
+        name="my_documents"
+        path="Documents/" />
+
+    <!-- For any other app-specific files -->
+    <external-files-path
+        name="my_app_files"
+        path="." />
+</paths>
+
+
+

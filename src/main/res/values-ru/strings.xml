@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity -->
+    <string name="current_folder_not_selected">Текущая папка: не выбрана</string>
+    <string name="unknown_folder">Неизвестная папка</string>
+    <string name="error_invalid_folder">Ошибка: недопустимая папка</string>
+    <string name="select_folder_first">Сначала выберите папку назначения.</string>
+    <string name="no_app_to_open_folder">Не найдено приложение для открытия папки.</string>
+    <string name="error_opening_folder">Ошибка при открытии папки.</string>
+    <string name="select_folder_button">Выбрать папку</string>
+    <string name="open_camera_button">Открыть камеру</string>
+    <string name="open_folder_button">Открыть папку</string>
+    <string name="how_to_use">Как использовать:</string>
+    <string name="how_to_use_1">1. Нажмите «Выбрать папку», чтобы указать место для ваших фото.</string>
+    <string name="how_to_use_2">2. Нажмите «Открыть камеру», чтобы начать делать приватные фото.</string>
+    <string name="how_to_use_3">3. Нажмите «Открыть папку», чтобы просмотреть сохранённые фото.</string>
+    <string name="important_nomedia">Важно: не удаляйте файл .nomedia из выбранной папки, иначе фото появятся в галерее.</string>
+
+    <!-- CameraActivity -->
+    <string name="camera_permission_required">Требуется разрешение на камеру.</string>
+    <string name="error_write_to_folder">Ошибка: не удаётся записать в папку назначения.</string>
+    <string name="error_create_file">Ошибка: не удалось создать файл.</string>
+    <string name="error_open_stream">Ошибка: не удалось открыть выходной поток.</string>
+    <string name="photo_capture_failed">Не удалось сделать фото.</string>
+    <string name="photo_saved">Фото сохранено!</string>
+    <string name="no_destination_folder">Папка назначения не выбрана.</string>
+    <string name="flash_not_available">Вспышка недоступна на этом устройстве.</string>
+    <string name="take_photo_button">Сделать фото</string>
+
+    <!-- Common -->
+    <string name="cancel">Отмена</string>
+    <string name="create">Создать</string>
+    <string name="delete">Удалить</string>
+    <string name="unhide">Показать</string>
+    <string name="hide">Скрыть</string>
+    <string name="rearrange">Переставить</string>
+    <string name="selected">Выбрано</string>
+    <string name="main_folders">Основные папки</string>
+    <string name="please_select_folder_first">Сначала выберите папку</string>
+    <string name="select_root_folder">Выбрать корневую папку</string>
+    <string name="drag_to_reorder">Перетащите для изменения порядка</string>
+    <string name="your_folders">Ваши папки</string>
+    <string name="no_root_folder_selected">Корневая папка не выбрана</string>
+    <string name="select_root_folder_message">Выберите корневую папку, чтобы организовать фото</string>
+    <string name="no_folders_yet">Папок пока нет</string>
+    <string name="create_first_folder_hint">Нажмите +, чтобы создать первую папку</string>
+    <string name="cd_done">Готово</string>
+    <string name="cd_add_folder">Добавить папку</string>
+    <string name="cd_menu">Меню</string>
+    <string name="cd_drag_handle">Ручка перетаскивания</string>
+    <string name="cd_folder_options">Параметры папки</string>
+    <string name="go_to_folder">Открыть папку</string>
+    <string name="cd_quick_camera">Быстрая камера</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">Режим выбора</string>
+    <string name="edit_mode">Режим редактирования</string>
+    <string name="view_photos">Просмотр фото</string>
+    <string name="deleting_ellipsis">Удаление…</string>
+    <string name="loading_ellipsis">Загрузка…</string>
+    <string name="cd_enable_select_mode">Включить режим выбора</string>
+    <string name="cd_refresh_photos">Обновить фото</string>
+    <string name="cd_exit_edit_mode">Выйти из режима редактирования</string>
+    <string name="cd_enter_edit_mode">Войти в режим редактирования</string>
+    <string name="cd_collapse">Свернуть</string>
+    <string name="cd_expand">Развернуть</string>
+    <string name="no_folder_selected">Папка не выбрана</string>
+    <string name="no_photos_yet_take_one">Фото ещё нет — сделайте снимок</string>
+    <string name="use_camera_ribbon">Используйте ленту камеры для съёмки</string>
+    <string name="no_photos_to_edit">Нет фото для редактирования</string>
+    <string name="take_some_photos_first">Сначала сделайте несколько фото</string>
+    <string name="cd_photo_thumbnail">Миниатюра фото</string>
+    <string name="action_cannot_be_undone">Это действие нельзя отменить</string>
+
+    <!-- Delete Folders Dialog -->
+    <string name="delete_folders_title">Удалить папки</string>
+    <string name="delete_folders_none">Нет папок для удаления</string>
+    <string name="delete_folders_instructions">Выберите папки для безвозвратного удаления из памяти</string>
+    <string name="delete_folders_warning">Все фото в выбранных папках будут безвозвратно удалены с устройства</string>
+
+    <!-- Delete Photos Dialog -->
+    <string name="delete_photos_title">Удалить фото</string>
+    <string name="photos_removed_warning">Все выбранные фото будут безвозвратно удалены с устройства</string>
+
+    <!-- Create Folder Dialog -->
+    <string name="create_new_folder_title">Создать новую папку</string>
+    <string name="enter_folder_name_prompt">Введите имя папки:</string>
+    <string name="folder_name_placeholder">Имя папки</string>
+    <string name="folder_name_label">Имя папки</string>
+    <string name="folder_name_examples">например: Квитанции, Путешествия, Семья…</string>
+    <string name="enter_folder_name_error">Введите имя папки.</string>
+
+    <!-- Unhide Folders Dialog -->
+    <string name="unhide_folders_title">Показать папки</string>
+    <string name="scanning_hidden_folders">Поиск скрытых папок…</string>
+    <string name="no_hidden_folders_found">Скрытые папки не найдены</string>
+    <string name="all_folders_visible">Все папки сейчас видимы</string>
+    <string name="select_folders_restore">Выберите папки для восстановления в основной список</string>
+    <string name="folders_added_in_order">Папки будут добавлены в порядке выбора</string>
+    <string name="hidden_folders_restorable">Скрытые папки можно восстановить через опцию «Показать»</string>
+    <string name="unhide_selected">Показать выбранное</string>
+
+    <!-- Full Screen Photo Viewer -->
+    <string name="cd_full_screen_photo">Фото на весь экран</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">Закрыть</string>
+
+    <!-- Camera Ribbon -->
+    <string name="camera_setup_failed">Не удалось настроить камеру</string>
+    <string name="camera_not_ready">Камера не готова</string>
+    <string name="error_saving_photo">Ошибка при сохранении фото: %1$s</string>
+    <string name="grant_permission">Предоставить доступ</string>
+    <string name="cd_close_camera">Закрыть камеру</string>
+
+    <!-- MainActivity -->
+    <string name="using_existing_save2folder">Используется существующий Save2Folder в выбранной папке.</string>
+    <string name="photos_deleted_failed">Удалено: %1$d, ошибок: %2$d</string>
+    <string name="failed_to_delete_photos">Не удалось удалить фото</string>
+    <string name="folder_deleted_success">Папка успешно удалена</string>
+    <string name="failed_to_delete_folder">Не удалось удалить папку</string>
+    <string name="save2folder_ready">Save2Folder готов. Добавлена первая папка «%1$s».</string>
+    <string name="setup_skipped_message">Настройка пропущена. Её можно выполнить позже в приложении.</string>
+    <string name="removed_deleted_folder">Удалённая папка «%1$s» убрана из списка</string>
+    <string name="removed_deleted_folders">Из списка убрано %1$d удалённых папок</string>
+    <string name="pick_subfolder">Выберите подпапку (не корень).</string>
+    <string name="folder_no_longer_exists">Эта папка больше не существует.</string>
+    <string name="install_file_manager">Установите файловый менеджер, чтобы просматривать папки.</string>
+    <string name="no_root_folder_selected_message">Корневая папка не выбрана. Сначала выберите папку.</string>
+    <string name="select_main_directory_first">Сначала выберите папку как основной каталог.</string>
+    <string name="cannot_write_root_folder">Невозможно записать в корневую папку. Проверьте разрешения.</string>
+    <string name="folder_created_selected">Папка «%1$s» создана и выбрана.</string>
+    <string name="failed_to_create_folder">Не удалось создать папку. Возможно, она уже существует.</string>
+    <string name="an_error_occurred">Произошла ошибка.</string>
+    <string name="nomedia_warning">Фото, сохранённые в эту папку, могут появиться в галерее. Это ограничение системы Android.</string>
+
+    <!-- Initial Setup -->
+    <string name="permission_not_granted">Разрешение не предоставлено. Повторите попытку.</string>
+    <string name="failed_access_selected_folder">Не удалось получить доступ к выбранной папке.</string>
+    <string name="could_not_create_save2folder_dir">Не удалось создать каталог «Save2Folder».</string>
+    <string name="please_choose_dcim">Выберите основной каталог «DCIM» (или существующий «Save2Folder»).</string>
+    <string name="could_not_create_first_folder">Не удалось создать первую папку.</string>
+    <string name="unexpected_error_setup">Во время настройки произошла непредвиденная ошибка.</string>
+
+    <!-- Hide Folders Dialog -->
+    <string name="hide_folders_title">Скрыть папки</string>
+    <string name="no_folders_available_to_hide">Нет папок для скрытия</string>
+    <string name="select_folders_to_hide">Выберите папки для скрытия в основном списке</string>
+    <string name="hide_selected">Скрыть выбранное</string>
+
+    <!-- Setup Welcome Dialog -->
+    <string name="all_set">Всё готово!</string>
+    <string name="welcome_to_app">Добро пожаловать в %1$s</string>
+    <string name="one_last_step">Последний шаг</string>
+    <string name="root_folder_label">Корневая папка: DCIM/Save2Folder</string>
+    <string name="first_folder_label">Первая папка: %1$s</string>
+    <string name="setup_instructions_1">Мы настроим сохранение фото в одном месте. Сначала назовите свою первую папку.</string>
+    <string name="setup_instructions_2">Мы создадим пространство Save2Folder в ваших «Фото» (DCIM). Это позволит приложению сохранять и организовывать изображения.</string>
+    <string name="creating_save2folder">Создание Save2Folder…</string>
+    <string name="start_using_app">Начать работу с приложением</string>
+    <string name="continue_button">Продолжить</string>
+    <string name="allow_access_photos">Разрешить доступ к Фото (DCIM)</string>
+    <string name="back">Назад</string>
+    <string name="skip_for_now">Пока пропустить</string>
+    <string name="choose_folder_icon">Выбрать значок папки</string>
+    <string name="choose_icon_for_folder">Выберите значок для «%1$s»</string>
+
+    <!-- Misc -->
+    <string name="default_folder_name">Моя папка</string>
+
+    <!-- Plurals -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">Удалить %1$d папку</item>
+        <item quantity="few">Удалить %1$d папки</item>
+        <item quantity="many">Удалить %1$d папок</item>
+        <item quantity="other">Удалить %1$d папок</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d фото</item>
+        <item quantity="few">%1$d фото</item>
+        <item quantity="many">%1$d фото</item>
+        <item quantity="other">%1$d фото</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d выбрано</item>
+        <item quantity="few">%1$d выбрано</item>
+        <item quantity="many">%1$d выбрано</item>
+        <item quantity="other">%1$d выбрано</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">Действительно удалить эту %1$d фотографию навсегда?</item>
+        <item quantity="few">Действительно удалить эти %1$d фотографии навсегда?</item>
+        <item quantity="many">Действительно удалить эти %1$d фотографий навсегда?</item>
+        <item quantity="other">Действительно удалить эти %1$d фото навсегда?</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">Удалена %1$d фотография</item>
+        <item quantity="few">Удалены %1$d фотографии</item>
+        <item quantity="many">Удалено %1$d фотографий</item>
+        <item quantity="other">Удалено %1$d фото</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">Успешно удалена %1$d папка</item>
+        <item quantity="few">Успешно удалены %1$d папки</item>
+        <item quantity="many">Успешно удалено %1$d папок</item>
+        <item quantity="other">Успешно удалено %1$d папок</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">Не удалось удалить %1$d папку</item>
+        <item quantity="few">Не удалось удалить %1$d папки</item>
+        <item quantity="many">Не удалось удалить %1$d папок</item>
+        <item quantity="other">Не удалось удалить %1$d папок</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">Скрыта %1$d папка</item>
+        <item quantity="few">Скрыты %1$d папки</item>
+        <item quantity="many">Скрыто %1$d папок</item>
+        <item quantity="other">Скрыто %1$d папок</item>
+    </plurals>
+</resources>

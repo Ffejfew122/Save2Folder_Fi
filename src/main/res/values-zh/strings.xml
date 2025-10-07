@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity -->
+    <string name="current_folder_not_selected">当前文件夹：未选择</string>
+    <string name="unknown_folder">未知文件夹</string>
+    <string name="error_invalid_folder">错误：无效的文件夹</string>
+    <string name="select_folder_first">请先选择目标文件夹。</string>
+    <string name="no_app_to_open_folder">未找到可打开该文件夹的应用。</string>
+    <string name="error_opening_folder">打开文件夹时出错。</string>
+    <string name="select_folder_button">选择文件夹</string>
+    <string name="open_camera_button">打开相机</string>
+    <string name="open_folder_button">打开文件夹</string>
+    <string name="how_to_use">使用方法：</string>
+    <string name="how_to_use_1">1. 点击“选择文件夹”来选择照片的保存位置。</string>
+    <string name="how_to_use_2">2. 点击“打开相机”开始拍摄私密照片。</string>
+    <string name="how_to_use_3">3. 点击“打开文件夹”查看已保存的照片。</string>
+    <string name="important_nomedia">重要提示：不要从所选文件夹中移除 .nomedia 文件，否则照片会出现在相册中。</string>
+
+    <!-- CameraActivity -->
+    <string name="camera_permission_required">需要相机权限。</string>
+    <string name="error_write_to_folder">错误：无法写入目标文件夹。</string>
+    <string name="error_create_file">错误：无法创建文件。</string>
+    <string name="error_open_stream">错误：无法打开输出流。</string>
+    <string name="photo_capture_failed">拍摄照片失败。</string>
+    <string name="photo_saved">照片已保存！</string>
+    <string name="no_destination_folder">未选择目标文件夹。</string>
+    <string name="flash_not_available">此设备不支持闪光灯。</string>
+    <string name="take_photo_button">拍照</string>
+
+    <!-- Common -->
+    <string name="cancel">取消</string>
+    <string name="create">创建</string>
+    <string name="delete">删除</string>
+    <string name="unhide">显示</string>
+    <string name="hide">隐藏</string>
+    <string name="rearrange">重新排序</string>
+    <string name="selected">已选择</string>
+    <string name="main_folders">主文件夹</string>
+    <string name="please_select_folder_first">请先选择文件夹</string>
+    <string name="select_root_folder">选择根文件夹</string>
+    <string name="drag_to_reorder">拖动以重新排序</string>
+    <string name="your_folders">你的文件夹</string>
+    <string name="no_root_folder_selected">未选择根文件夹</string>
+    <string name="select_root_folder_message">选择根文件夹以整理你的照片</string>
+    <string name="no_folders_yet">暂无文件夹</string>
+    <string name="create_first_folder_hint">点击 + 创建你的第一个文件夹</string>
+    <string name="cd_done">完成</string>
+    <string name="cd_add_folder">添加文件夹</string>
+    <string name="cd_menu">菜单</string>
+    <string name="cd_drag_handle">拖动手柄</string>
+    <string name="cd_folder_options">文件夹选项</string>
+    <string name="go_to_folder">打开文件夹</string>
+    <string name="cd_quick_camera">快速相机</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">选择模式</string>
+    <string name="edit_mode">编辑模式</string>
+    <string name="view_photos">查看照片</string>
+    <string name="deleting_ellipsis">正在删除…</string>
+    <string name="loading_ellipsis">正在加载…</string>
+    <string name="cd_enable_select_mode">启用选择模式</string>
+    <string name="cd_refresh_photos">刷新照片</string>
+    <string name="cd_exit_edit_mode">退出编辑模式</string>
+    <string name="cd_enter_edit_mode">进入编辑模式</string>
+    <string name="cd_collapse">收起</string>
+    <string name="cd_expand">展开</string>
+    <string name="no_folder_selected">未选择文件夹</string>
+    <string name="no_photos_yet_take_one">暂无照片 — 拍一张</string>
+    <string name="use_camera_ribbon">使用相机功能条拍照</string>
+    <string name="no_photos_to_edit">无可编辑的照片</string>
+    <string name="take_some_photos_first">请先拍几张照片</string>
+    <string name="cd_photo_thumbnail">照片缩略图</string>
+    <string name="action_cannot_be_undone">此操作无法撤销</string>
+
+    <!-- Delete Folders Dialog -->
+    <string name="delete_folders_title">删除文件夹</string>
+    <string name="delete_folders_none">没有可删除的文件夹</string>
+    <string name="delete_folders_instructions">选择要从存储中永久删除的文件夹</string>
+    <string name="delete_folders_warning">所选文件夹中的所有照片将从你的设备中永久删除</string>
+
+    <!-- Delete Photos Dialog -->
+    <string name="delete_photos_title">删除照片</string>
+    <string name="photos_removed_warning">所选照片将从你的设备中永久删除</string>
+
+    <!-- Create Folder Dialog -->
+    <string name="create_new_folder_title">创建新文件夹</string>
+    <string name="enter_folder_name_prompt">输入文件夹名称：</string>
+    <string name="folder_name_placeholder">文件夹名称</string>
+    <string name="folder_name_label">文件夹名称</string>
+    <string name="folder_name_examples">例如：收据、旅行、家庭…</string>
+    <string name="enter_folder_name_error">请输入文件夹名称。</string>
+
+    <!-- Unhide Folders Dialog -->
+    <string name="unhide_folders_title">显示文件夹</string>
+    <string name="scanning_hidden_folders">正在扫描隐藏的文件夹…</string>
+    <string name="no_hidden_folders_found">未找到隐藏的文件夹</string>
+    <string name="all_folders_visible">所有文件夹当前均可见</string>
+    <string name="select_folders_restore">选择要恢复到主列表的文件夹</string>
+    <string name="folders_added_in_order">文件夹将按选择顺序添加</string>
+    <string name="hidden_folders_restorable">可通过“显示”选项恢复隐藏的文件夹</string>
+    <string name="unhide_selected">显示所选</string>
+
+    <!-- Full Screen Photo Viewer -->
+    <string name="cd_full_screen_photo">全屏照片</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">关闭</string>
+
+    <!-- Camera Ribbon -->
+    <string name="camera_setup_failed">相机设置失败</string>
+    <string name="camera_not_ready">相机未就绪</string>
+    <string name="error_saving_photo">保存照片出错：%1$s</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="cd_close_camera">关闭相机</string>
+
+    <!-- MainActivity -->
+    <string name="using_existing_save2folder">正在使用所选文件夹中的现有 Save2Folder。</string>
+    <string name="photos_deleted_failed">已删除 %1$d，失败 %2$d</string>
+    <string name="failed_to_delete_photos">删除照片失败</string>
+    <string name="folder_deleted_success">文件夹删除成功</string>
+    <string name="failed_to_delete_folder">删除文件夹失败</string>
+    <string name="save2folder_ready">Save2Folder 已就绪。已添加首个文件夹“%1$s”。</string>
+    <string name="setup_skipped_message">已跳过设置。你可以稍后在应用中配置。</string>
+    <string name="removed_deleted_folder">已从列表中移除已删除的文件夹“%1$s”</string>
+    <string name="removed_deleted_folders">已从列表中移除 %1$d 个已删除的文件夹</string>
+    <string name="pick_subfolder">请选择子文件夹（不是根目录）。</string>
+    <string name="folder_no_longer_exists">该文件夹已不存在。</string>
+    <string name="install_file_manager">请安装文件管理器应用以浏览文件夹。</string>
+    <string name="no_root_folder_selected_message">未选择根文件夹。请先选择文件夹。</string>
+    <string name="select_main_directory_first">请先选择一个文件夹作为主目录。</string>
+    <string name="cannot_write_root_folder">无法写入根文件夹。请检查其权限。</string>
+    <string name="folder_created_selected">已创建并选中文件夹“%1$s”。</string>
+    <string name="failed_to_create_folder">创建文件夹失败。可能已存在。</string>
+    <string name="an_error_occurred">发生错误。</string>
+    <string name="nomedia_warning">保存到此文件夹的照片可能会显示在你的相册中。这是 Android 系统限制。</string>
+
+    <!-- Initial Setup -->
+    <string name="permission_not_granted">未授予权限。请重试。</string>
+    <string name="failed_access_selected_folder">无法访问所选文件夹。</string>
+    <string name="could_not_create_save2folder_dir">无法创建“Save2Folder”目录。</string>
+    <string name="please_choose_dcim">请选择主“DCIM”文件夹（或现有的“Save2Folder”）。</string>
+    <string name="could_not_create_first_folder">无法创建你的第一个文件夹。</string>
+    <string name="unexpected_error_setup">设置过程中发生意外错误。</string>
+
+    <!-- Hide Folders Dialog -->
+    <string name="hide_folders_title">隐藏文件夹</string>
+    <string name="no_folders_available_to_hide">没有可隐藏的文件夹</string>
+    <string name="select_folders_to_hide">选择要从主列表中隐藏的文件夹</string>
+    <string name="hide_selected">隐藏所选</string>
+
+    <!-- Setup Welcome Dialog -->
+    <string name="all_set">一切就绪！</string>
+    <string name="welcome_to_app">欢迎使用 %1$s</string>
+    <string name="one_last_step">最后一步</string>
+    <string name="root_folder_label">根文件夹：DCIM/Save2Folder</string>
+    <string name="first_folder_label">第一个文件夹：%1$s</string>
+    <string name="setup_instructions_1">我们将把照片保存到同一位置。首先，请为你的第一个文件夹命名。</string>
+    <string name="setup_instructions_2">我们会在你的照片（DCIM）中创建一个 Save2Folder 空间。这让应用可以保存并整理你的图片。</string>
+    <string name="creating_save2folder">正在创建 Save2Folder…</string>
+    <string name="start_using_app">开始使用应用</string>
+    <string name="continue_button">继续</string>
+    <string name="allow_access_photos">允许访问照片（DCIM）</string>
+    <string name="back">返回</string>
+    <string name="skip_for_now">暂时跳过</string>
+    <string name="choose_folder_icon">选择文件夹图标</string>
+    <string name="choose_icon_for_folder">为“%1$s”选择图标</string>
+
+    <!-- Misc -->
+    <string name="default_folder_name">我的文件夹</string>
+
+    <!-- Plurals -->
+    <plurals name="delete_folders_button">
+        <item quantity="other">删除 %1$d 个文件夹</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="other">%1$d 张照片</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="other">已选择 %1$d 项</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="other">确定要永久删除这 %1$d 张照片吗？</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="other">已删除 %1$d 张照片</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="other">已成功删除 %1$d 个文件夹</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="other">删除 %1$d 个文件夹失败</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="other">已隐藏 %1$d 个文件夹</item>
+    </plurals>
+</resources>

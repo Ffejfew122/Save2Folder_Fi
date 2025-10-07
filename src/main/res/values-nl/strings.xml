@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity Strings -->
+    <string name="current_folder_not_selected">Aktueller Ordner: Nicht ausgewählt</string>
+    <string name="folder_prefix" translatable="false">Ordner: %1$s</string>
+    <string name="unknown_folder">Unbekannter Ordner</string>
+    <string name="error_invalid_folder">Fehler: Ungültiger Ordner</string>
+    <string name="select_folder_first">Bitte wählen Sie zuerst einen Zielordner aus.</string>
+    <string name="no_app_to_open_folder">Keine Anwendung gefunden, um den Ordner zu öffnen.</string>
+    <string name="error_opening_folder">Fehler beim Öffnen des Ordners.</string>
+    <string name="select_folder_button">Ordner auswählen</string>
+    <string name="open_camera_button">Kamera öffnen</string>
+    <string name="open_folder_button">Ordner öffnen</string>
+    <string name="how_to_use">So verwenden Sie die App:</string>
+    <string name="how_to_use_1">1. Tippen Sie auf "Ordner auswählen", um ein Ziel für Ihre Fotos zu wählen.</string>
+    <string name="how_to_use_2">2. Tippen Sie auf "Kamera öffnen", um private Fotos aufzunehmen.</string>
+    <string name="how_to_use_3">3. Tippen Sie auf "Ordner öffnen", um Ihre gespeicherten Fotos anzuzeigen.</string>
+    <string name="important_nomedia">Wichtig: Entfernen Sie nicht die .nomedia-Datei aus dem ausgewählten Ordner, sonst werden die Fotos in der Galerie sichtbar.</string>
+
+    <!-- CameraActivity Strings -->
+    <string name="camera_permission_required">Kamera-Berechtigung ist erforderlich.</string>
+    <string name="error_write_to_folder">Fehler: Kann nicht in den Zielordner schreiben.</string>
+    <string name="error_create_file">Fehler: Konnte Datei nicht erstellen.</string>
+    <string name="error_open_stream">Fehler: Konnte Ausgabestrom nicht öffnen.</string>
+    <string name="photo_capture_failed">Fotoaufnahme fehlgeschlagen.</string>
+    <string name="photo_saved">Foto gespeichert!</string>
+    <string name="no_destination_folder">Kein Zielordner ausgewählt.</string>
+    <string name="flash_not_available">Blitz auf diesem Gerät nicht verfügbar.</string>
+    <string name="take_photo_button">Foto aufnehmen</string>
+
+    <!-- Common Strings -->
+    <string name="cancel">Abbrechen</string>
+    <string name="create">Erstellen</string>
+    <string name="delete">Löschen</string>
+    <string name="unhide">Einblenden</string>
+    <string name="hide">Ausblenden</string>
+    <string name="rearrange">Neu anordnen</string>
+    <string name="selected">Ausgewählt</string>
+    <string name="main_folders">Hauptordner</string>
+    <string name="please_select_folder_first">Bitte wählen Sie zuerst einen Ordner aus</string>
+    <string name="select_root_folder">Stammordner auswählen</string>
+    <string name="drag_to_reorder">Ziehen zum Neuordnen</string>
+    <string name="your_folders">Ihre Ordner</string>
+    <string name="no_root_folder_selected">Kein Stammordner ausgewählt</string>
+    <string name="select_root_folder_message">Wählen Sie einen Stammordner aus, um Ihre Fotos zu organisieren</string>
+    <string name="no_folders_yet">Noch keine Ordner</string>
+    <string name="create_first_folder_hint">Tippen Sie auf +, um Ihren ersten Ordner zu erstellen</string>
+    <string name="cd_done">Fertig</string>
+    <string name="cd_add_folder">Ordner hinzufügen</string>
+    <string name="cd_menu">Menü</string>
+    <string name="cd_drag_handle">Zieh-Handle</string>
+    <string name="cd_folder_options">Ordneroptionen</string>
+    <string name="go_to_folder">Zu Ordner gehen</string>
+    <string name="cd_quick_camera">Schnellkamera</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">Auswahlmodus</string>
+    <string name="edit_mode">Bearbeitungsmodus</string>
+    <string name="view_photos">Fotos anzeigen</string>
+    <string name="deleting_ellipsis">Wird gelöscht...</string>
+    <string name="loading_ellipsis">Wird geladen...</string>
+    <string name="cd_enable_select_mode">Auswahlmodus aktivieren</string>
+    <string name="cd_refresh_photos">Fotos aktualisieren</string>
+    <string name="cd_exit_edit_mode">Bearbeitungsmodus verlassen</string>
+    <string name="cd_enter_edit_mode">Bearbeitungsmodus aktivieren</string>
+    <string name="cd_collapse">Einklappen</string>
+    <string name="cd_expand">Ausklappen</string>
+    <string name="no_folder_selected">Kein Ordner ausgewählt</string>
+    <string name="camera_emoji" translatable="false">📷</string>
+    <string name="no_photos_yet_take_one">Noch keine Fotos — nehmen Sie eines auf</string>
+    <string name="use_camera_ribbon">Verwenden Sie das Kamera-Band, um Fotos aufzunehmen</string>
+    <string name="ellipsis" translatable="false">...</string>
+    <string name="no_photos_to_edit">Keine Fotos zum Bearbeiten</string>
+    <string name="take_some_photos_first">Nehmen Sie zuerst einige Fotos auf</string>
+    <string name="cd_photo_thumbnail">Foto-Vorschaubild</string>
+    <string name="action_cannot_be_undone">Diese Aktion kann nicht rückgängig gemacht werden</string>
+
+    <!-- Delete Folders Dialog -->
+    <string name="delete_folders_title">Ordner löschen</string>
+    <string name="delete_folders_none">Keine Ordner zum Löschen verfügbar</string>
+    <string name="delete_folders_instructions">Wählen Sie Ordner aus, die dauerhaft vom Speicher gelöscht werden sollen</string>
+    <string name="delete_folders_warning">Alle Fotos in den ausgewählten Ordnern werden dauerhaft von Ihrem Gerät gelöscht</string>
+
+    <!-- Delete Photos Dialog -->
+    <string name="delete_photos_title">Fotos löschen</string>
+    <string name="photos_removed_warning">Alle ausgewählten Fotos werden dauerhaft von Ihrem Gerät entfernt</string>
+
+    <!-- Create Folder Dialog -->
+    <string name="create_new_folder_title">Neuen Ordner erstellen</string>
+    <string name="enter_folder_name_prompt">Ordnername eingeben:</string>
+    <string name="folder_name_placeholder">Ordnername</string>
+    <string name="folder_name_label">Ordnername</string>
+    <string name="folder_name_examples">z.B. Belege, Reisen, Familie…</string>
+    <string name="enter_folder_name_error">Bitte geben Sie einen Ordnernamen ein.</string>
+
+    <!-- Unhide Folders Dialog -->
+    <string name="unhide_folders_title">Ordner einblenden</string>
+    <string name="scanning_hidden_folders">Suche nach ausgeblendeten Ordnern...</string>
+    <string name="no_hidden_folders_found">Keine ausgeblendeten Ordner gefunden</string>
+    <string name="all_folders_visible">Alle Ordner sind derzeit sichtbar</string>
+    <string name="select_folders_restore">Wählen Sie Ordner aus, die zur Hauptliste hinzugefügt werden sollen</string>
+    <string name="folders_added_in_order">Ordner werden in der Reihenfolge hinzugefügt, in der Sie sie auswählen</string>
+    <string name="hidden_folders_restorable">Ausgeblendete Ordner können über die Option "Einblenden" wiederhergestellt werden</string>
+    <string name="unhide_selected">Ausgewählte einblenden</string>
+
+    <!-- Full Screen Photo Viewer -->
+    <string name="cd_full_screen_photo">Vollbild-Foto</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">Schließen</string>
+
+    <!-- Camera Ribbon -->
+    <string name="camera_setup_failed">Kamera-Setup fehlgeschlagen</string>
+    <string name="camera_not_ready">Kamera nicht bereit</string>
+    <string name="error_saving_photo">Fehler beim Speichern des Fotos: %1$s</string>
+    <string name="grant_permission">Berechtigung erteilen</string>
+    <string name="cd_close_camera">Kamera schließen</string>
+    <string name="flash_symbol" translatable="false">⚡</string>
+
+    <!-- MainActivity -->
+    <string name="using_existing_save2folder">Verwende vorhandenes Save2Folder im ausgewählten Ordner.</string>
+    <string name="photos_deleted_failed">%1$d gelöscht, %2$d fehlgeschlagen</string>
+    <string name="failed_to_delete_photos">Fehler beim Löschen der Fotos</string>
+    <string name="folder_deleted_success">Ordner erfolgreich gelöscht</string>
+    <string name="failed_to_delete_folder">Fehler beim Löschen des Ordners</string>
+    <string name="save2folder_ready">Save2Folder ist bereit. Erster Ordner "%1$s" hinzugefügt.</string>
+    <string name="setup_skipped_message">Setup übersprungen. Sie können es später in der App konfigurieren.</string>
+    <string name="removed_deleted_folder">Gelöschten Ordner "%1$s" aus der Liste entfernt</string>
+    <string name="removed_deleted_folders">%1$d gelöschte Ordner aus der Liste entfernt</string>
+    <string name="pick_subfolder">Bitte wählen Sie einen Unterordner (nicht den Stammordner).</string>
+    <string name="folder_no_longer_exists">Dieser Ordner existiert nicht mehr.</string>
+    <string name="install_file_manager">Bitte installieren Sie eine Dateimanager-App, um Ordner zu durchsuchen.</string>
+    <string name="no_root_folder_selected_message">Kein Stammordner ausgewählt. Bitte wählen Sie zuerst einen Ordner aus.</string>
+    <string name="select_main_directory_first">Bitte wählen Sie zuerst einen Ordner als Hauptverzeichnis aus.</string>
+    <string name="cannot_write_root_folder">Kann nicht in den Stammordner schreiben. Bitte überprüfen Sie dessen Berechtigungen.</string>
+    <string name="folder_created_selected">Ordner "%1$s" erstellt und ausgewählt.</string>
+    <string name="failed_to_create_folder">Fehler beim Erstellen des Ordners. Er könnte bereits existieren.</string>
+    <string name="an_error_occurred">Ein Fehler ist aufgetreten.</string>
+    <string name="nomedia_warning">In diesem Ordner gespeicherte Fotos könnten in Ihrer Galerie erscheinen. Dies ist eine Android-Systemeinschränkung.</string>
+
+    <!-- Initial Setup -->
+    <string name="permission_not_granted">Berechtigung wurde nicht erteilt. Bitte versuchen Sie es erneut.</string>
+    <string name="failed_access_selected_folder">Fehler beim Zugriff auf den ausgewählten Ordner.</string>
+    <string name="could_not_create_save2folder_dir">Konnte das "Save2Folder"-Verzeichnis nicht erstellen.</string>
+    <string name="please_choose_dcim">Bitte wählen Sie den Haupt-"DCIM"-Ordner (oder das vorhandene "Save2Folder").</string>
+    <string name="could_not_create_first_folder">Konnte Ihren ersten Ordner nicht erstellen.</string>
+    <string name="unexpected_error_setup">Ein unerwarteter Fehler ist während der Einrichtung aufgetreten.</string>
+
+    <!-- Hide Folders Dialog -->
+    <string name="hide_folders_title">Ordner ausblenden</string>
+    <string name="no_folders_available_to_hide">Keine Ordner zum Ausblenden verfügbar</string>
+    <string name="select_folders_to_hide">Wählen Sie Ordner aus, die aus der Hauptliste ausgeblendet werden sollen</string>
+    <string name="hide_selected">Ausgewählte ausblenden</string>
+
+    <!-- Setup Welcome Dialog -->
+    <string name="all_set">Alles fertig!</string>
+    <string name="welcome_to_app">Willkommen bei %1$s</string>
+    <string name="one_last_step">Ein letzter Schritt</string>
+    <string name="root_folder_label">Stammordner: DCIM/Save2Folder</string>
+    <string name="first_folder_label">Erster Ordner: %1$s</string>
+    <string name="setup_instructions_1">Wir richten alles so ein, dass Ihre Fotos automatisch an einem Ort gespeichert werden. Benennen Sie zuerst Ihren ersten Ordner.</string>
+    <string name="setup_instructions_2">Wir erstellen einen Save2Folder-Bereich in Ihren Fotos (DCIM). Damit kann die App Ihre Bilder für Sie speichern und organisieren.</string>
+    <string name="creating_save2folder">Erstelle Save2Folder…</string>
+    <string name="start_using_app">App verwenden</string>
+    <string name="continue_button">Weiter</string>
+    <string name="allow_access_photos">Zugriff auf Fotos (DCIM) erlauben</string>
+    <string name="back">Zurück</string>
+    <string name="skip_for_now">Vorerst überspringen</string>
+    <string name="choose_folder_icon">Mappictogram kiezen</string>
+    <string name="choose_icon_for_folder">Kies een pictogram voor “%1$s”</string>
+
+    <!-- Misc -->
+    <string name="default_folder_name">Mein Ordner</string>
+
+    <!-- Plurals -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">%1$d Ordner löschen</item>
+        <item quantity="other">%1$d Ordner löschen</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d Foto</item>
+        <item quantity="other">%1$d Fotos</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d ausgewählt</item>
+        <item quantity="other">%1$d ausgewählt</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">Sind Sie sicher, dass Sie dieses %1$d Foto dauerhaft löschen möchten?</item>
+        <item quantity="other">Sind Sie sicher, dass Sie diese %1$d Fotos dauerhaft löschen möchten?</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">%1$d Foto gelöscht</item>
+        <item quantity="other">%1$d Fotos gelöscht</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">%1$d Ordner erfolgreich gelöscht</item>
+        <item quantity="other">%1$d Ordner erfolgreich gelöscht</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">Fehler beim Löschen von %1$d Ordner</item>
+        <item quantity="other">Fehler beim Löschen von %1$d Ordnern</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">%1$d Ordner ausgeblendet</item>
+        <item quantity="other">%1$d Ordner ausgeblendet</item>
+    </plurals>
+</resources>

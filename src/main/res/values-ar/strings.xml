@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity -->
+    <string name="current_folder_not_selected">المجلد الحالي: غير محدد</string>
+    <string name="unknown_folder">مجلد غير معروف</string>
+    <string name="error_invalid_folder">خطأ: مجلد غير صالح</string>
+    <string name="select_folder_first">يرجى تحديد مجلد وجهة أولاً.</string>
+    <string name="no_app_to_open_folder">لا توجد تطبيقات لفتح المجلد.</string>
+    <string name="error_opening_folder">حدث خطأ أثناء فتح المجلد.</string>
+    <string name="select_folder_button">تحديد مجلد</string>
+    <string name="open_camera_button">فتح الكاميرا</string>
+    <string name="open_folder_button">فتح المجلد</string>
+    <string name="how_to_use">كيفية الاستخدام:</string>
+    <string name="how_to_use_1">1. اضغط «تحديد مجلد» لاختيار مكان حفظ الصور.</string>
+    <string name="how_to_use_2">2. اضغط «فتح الكاميرا» لبدء التقاط الصور الخاصة.</string>
+    <string name="how_to_use_3">3. اضغط «فتح المجلد» لعرض صورك المحفوظة.</string>
+    <string name="important_nomedia">مهم: لا تحذف ملف ‎.nomedia من المجلد المحدد، وإلا ستظهر الصور في المعرض.</string>
+
+    <!-- CameraActivity -->
+    <string name="camera_permission_required">إذن الكاميرا مطلوب.</string>
+    <string name="error_write_to_folder">خطأ: تعذر الكتابة إلى مجلد الوجهة.</string>
+    <string name="error_create_file">خطأ: تعذر إنشاء الملف.</string>
+    <string name="error_open_stream">خطأ: تعذر فتح مجرى الإخراج.</string>
+    <string name="photo_capture_failed">فشل التقاط الصورة.</string>
+    <string name="photo_saved">تم حفظ الصورة!</string>
+    <string name="no_destination_folder">لم يتم اختيار مجلد وجهة.</string>
+    <string name="flash_not_available">الفلاش غير متاح على هذا الجهاز.</string>
+    <string name="take_photo_button">التقاط صورة</string>
+
+    <!-- عام -->
+    <string name="cancel">إلغاء</string>
+    <string name="create">إنشاء</string>
+    <string name="delete">حذف</string>
+    <string name="unhide">إظهار</string>
+    <string name="hide">إخفاء</string>
+    <string name="rearrange">إعادة ترتيب</string>
+    <string name="selected">محدّد</string>
+    <string name="main_folders">المجلدات الرئيسية</string>
+    <string name="please_select_folder_first">يرجى تحديد مجلد أولاً</string>
+    <string name="select_root_folder">تحديد المجلد الجذر</string>
+    <string name="drag_to_reorder">اسحب لإعادة الترتيب</string>
+    <string name="your_folders">مجلداتك</string>
+    <string name="no_root_folder_selected">لم يتم تحديد مجلد جذر</string>
+    <string name="select_root_folder_message">حدد مجلداً جذرياً لتنظيم صورك</string>
+    <string name="no_folders_yet">لا توجد مجلدات بعد</string>
+    <string name="create_first_folder_hint">اضغط + لإنشاء مجلدك الأول</string>
+    <string name="cd_done">تم</string>
+    <string name="cd_add_folder">إضافة مجلد</string>
+    <string name="cd_menu">القائمة</string>
+    <string name="cd_drag_handle">مقبض السحب</string>
+    <string name="cd_folder_options">خيارات المجلد</string>
+    <string name="go_to_folder">الانتقال إلى المجلد</string>
+    <string name="cd_quick_camera">كاميرا سريعة</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">وضع التحديد</string>
+    <string name="edit_mode">وضع التحرير</string>
+    <string name="view_photos">عرض الصور</string>
+    <string name="deleting_ellipsis">جارٍ الحذف…</string>
+    <string name="loading_ellipsis">جارٍ التحميل…</string>
+    <string name="cd_enable_select_mode">تفعيل وضع التحديد</string>
+    <string name="cd_refresh_photos">تحديث الصور</string>
+    <string name="cd_exit_edit_mode">الخروج من وضع التحرير</string>
+    <string name="cd_enter_edit_mode">الدخول إلى وضع التحرير</string>
+    <string name="cd_collapse">طي</string>
+    <string name="cd_expand">توسيع</string>
+    <string name="no_folder_selected">لم يتم تحديد مجلد</string>
+    <string name="no_photos_yet_take_one">لا صور بعد — التقط واحدة</string>
+    <string name="use_camera_ribbon">استخدم شريط الكاميرا لالتقاط الصور</string>
+    <string name="no_photos_to_edit">لا توجد صور لتحريرها</string>
+    <string name="take_some_photos_first">التقط بعض الصور أولاً</string>
+    <string name="cd_photo_thumbnail">مصغّر الصورة</string>
+    <string name="action_cannot_be_undone">هذا الإجراء لا يمكن التراجع عنه</string>
+
+    <!-- حوار حذف المجلدات -->
+    <string name="delete_folders_title">حذف المجلدات</string>
+    <string name="delete_folders_none">لا توجد مجلدات للحذف</string>
+    <string name="delete_folders_instructions">حدد مجلدات لحذفها نهائياً من التخزين</string>
+    <string name="delete_folders_warning">ستُحذف جميع الصور في المجلدات المحددة نهائياً من جهازك</string>
+
+    <!-- حوار حذف الصور -->
+    <string name="delete_photos_title">حذف الصور</string>
+    <string name="photos_removed_warning">ستُحذف جميع الصور المحددة نهائياً من جهازك</string>
+
+    <!-- إنشاء مجلد -->
+    <string name="create_new_folder_title">إنشاء مجلد جديد</string>
+    <string name="enter_folder_name_prompt">أدخل اسم المجلد:</string>
+    <string name="folder_name_placeholder">اسم المجلد</string>
+    <string name="folder_name_label">اسم المجلد</string>
+    <string name="folder_name_examples">مثال: إيصالات، سفر، عائلة…</string>
+    <string name="enter_folder_name_error">يرجى إدخال اسم مجلد.</string>
+
+    <!-- إظهار المجلدات (إلغاء الإخفاء) -->
+    <string name="unhide_folders_title">إظهار المجلدات</string>
+    <string name="scanning_hidden_folders">جارٍ البحث عن المجلدات المخفية…</string>
+    <string name="no_hidden_folders_found">لم يتم العثور على مجلدات مخفية</string>
+    <string name="all_folders_visible">جميع المجلدات مرئية حالياً</string>
+    <string name="select_folders_restore">حدد مجلدات لاستعادتها إلى القائمة الرئيسية</string>
+    <string name="folders_added_in_order">ستُضاف المجلدات حسب ترتيب اختيارك</string>
+    <string name="hidden_folders_restorable">يمكن استعادة المجلدات المخفية عبر خيار «إظهار»</string>
+    <string name="unhide_selected">إظهار المحدد</string>
+
+    <!-- عارض الصور بملء الشاشة -->
+    <string name="cd_full_screen_photo">صورة بملء الشاشة</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">إغلاق</string>
+
+    <!-- شريط الكاميرا -->
+    <string name="camera_setup_failed">فشل إعداد الكاميرا</string>
+    <string name="camera_not_ready">الكاميرا غير جاهزة</string>
+    <string name="error_saving_photo">خطأ أثناء حفظ الصورة: %1$s</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="cd_close_camera">إغلاق الكاميرا</string>
+
+    <!-- رسائل MainActivity -->
+    <string name="using_existing_save2folder">يتم استخدام Save2Folder الموجود داخل المجلد المحدد.</string>
+    <string name="photos_deleted_failed">تم الحذف: %1$d، فشل: %2$d</string>
+    <string name="failed_to_delete_photos">فشل حذف الصور</string>
+    <string name="folder_deleted_success">تم حذف المجلد بنجاح</string>
+    <string name="failed_to_delete_folder">فشل حذف المجلد</string>
+    <string name="save2folder_ready">Save2Folder جاهز. تمت إضافة المجلد الأول «%1$s».</string>
+    <string name="setup_skipped_message">تخطي الإعداد. يمكنك إكماله لاحقاً من التطبيق.</string>
+    <string name="removed_deleted_folder">تمت إزالة المجلد المحذوف «%1$s» من القائمة</string>
+    <string name="removed_deleted_folders">تمت إزالة %1$d مجلدات محذوفة من القائمة</string>
+    <string name="pick_subfolder">يرجى اختيار مجلد فرعي (ليس الجذر).</string>
+    <string name="folder_no_longer_exists">هذا المجلد لم يعد موجوداً.</string>
+    <string name="install_file_manager">يرجى تثبيت تطبيق لإدارة الملفات لتصفح المجلدات.</string>
+    <string name="no_root_folder_selected_message">لم يتم تحديد مجلد جذر. يرجى تحديد مجلد أولاً.</string>
+    <string name="select_main_directory_first">يرجى أولاً تحديد مجلد ليكون الدليل الرئيسي.</string>
+    <string name="cannot_write_root_folder">تعذر الكتابة إلى المجلد الجذر. يرجى التحقق من الأذونات.</string>
+    <string name="folder_created_selected">تم إنشاء المجلد «%1$s» وتحديده.</string>
+    <string name="failed_to_create_folder">فشل إنشاء المجلد. قد يكون موجوداً بالفعل.</string>
+    <string name="an_error_occurred">حدث خطأ.</string>
+    <string name="nomedia_warning">قد تظهر الصور المحفوظة في هذا المجلد ضمن معرضك. هذا قيد من نظام أندرويد.</string>
+
+    <!-- الإعداد الأولي -->
+    <string name="permission_not_granted">لم يتم منح الإذن. حاول مرة أخرى.</string>
+    <string name="failed_access_selected_folder">فشل الوصول إلى المجلد المحدد.</string>
+    <string name="could_not_create_save2folder_dir">تعذر إنشاء دليل «Save2Folder».</string>
+    <string name="please_choose_dcim">يرجى اختيار مجلد «DCIM» الرئيسي (أو «Save2Folder» الموجود).</string>
+    <string name="could_not_create_first_folder">تعذر إنشاء مجلدك الأول.</string>
+    <string name="unexpected_error_setup">حدث خطأ غير متوقع أثناء الإعداد.</string>
+
+    <!-- شاشة ترحيب الإعداد -->
+    <string name="all_set">كل شيء جاهز!</string>
+    <string name="welcome_to_app">مرحباً بك في %1$s</string>
+    <string name="one_last_step">خطوة أخيرة</string>
+    <string name="root_folder_label">المجلد الجذر: DCIM/Save2Folder</string>
+    <string name="first_folder_label">أول مجلد: %1$s</string>
+    <string name="setup_instructions_1">سنضبط التطبيق ليحفظ صورك في مكان واحد. أولاً، سمِّ مجلدك الأول.</string>
+    <string name="setup_instructions_2">سننشئ مساحة Save2Folder داخل صورك (DCIM) ليحفظ التطبيق صورك وينظّمها.</string>
+    <string name="creating_save2folder">جارٍ إنشاء Save2Folder…</string>
+    <string name="start_using_app">ابدأ استخدام التطبيق</string>
+    <string name="continue_button">متابعة</string>
+    <string name="allow_access_photos">السماح بالوصول إلى الصور (DCIM)</string>
+    <string name="back">رجوع</string>
+    <string name="skip_for_now">تخطي حالياً</string>
+    <string name="choose_folder_icon">اختر أيقونة المجلد</string>
+    <string name="choose_icon_for_folder">اختر أيقونة لـ «%1$s»</string>
+
+    <!-- متفرقات -->
+    <string name="default_folder_name">مجلدي</string>
+
+    <!-- Plurals (one/other kept) -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">حذف %1$d مجلد</item>
+        <item quantity="other">حذف %1$d مجلدات</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d صورة</item>
+        <item quantity="other">%1$d صور</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d محددة</item>
+        <item quantity="other">%1$d محددة</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">هل تريد حذف هذه %1$d صورة نهائياً؟</item>
+        <item quantity="other">هل تريد حذف هذه %1$d صور نهائياً؟</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">تم حذف %1$d صورة</item>
+        <item quantity="other">تم حذف %1$d صور</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">تم حذف %1$d مجلد بنجاح</item>
+        <item quantity="other">تم حذف %1$d مجلدات بنجاح</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">فشل حذف %1$d مجلد</item>
+        <item quantity="other">فشل حذف %1$d مجلدات</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">%1$d مجلد مخفي</item>
+        <item quantity="other">%1$d مجلدات مخفية</item>
+    </plurals>
+</resources>

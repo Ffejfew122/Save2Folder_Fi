@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity Strings -->
+    <string name="current_folder_not_selected">Current Folder: Not Selected</string>
+    <string name="folder_prefix" translatable="false">Folder: %1$s</string>
+    <string name="unknown_folder">Unknown Folder</string>
+    <string name="error_invalid_folder">Error: Invalid Folder</string>
+    <string name="select_folder_first">Please select a destination folder first.</string>
+    <string name="no_app_to_open_folder">No application found to open the folder.</string>
+    <string name="error_opening_folder">Error opening folder.</string>
+    <string name="select_folder_button">Select Folder</string>
+    <string name="open_camera_button">Open Camera</string>
+    <string name="open_folder_button">Open Folder</string>
+    <string name="how_to_use">How to Use:</string>
+    <string name="how_to_use_1">1. Tap "Select Folder" to choose a destination for your photos.</string>
+    <string name="how_to_use_2">2. Tap "Open Camera" to start taking private photos.</string>
+    <string name="how_to_use_3">3. Tap "Open Folder" to view your saved photos.</string>
+    <string name="important_nomedia">Important: Do not remove the .nomedia file from the selected folder, or photos will become visible in the gallery.</string>
+
+    <!-- CameraActivity Strings -->
+    <string name="camera_permission_required">Camera permission is required.</string>
+    <string name="error_write_to_folder">Error: Cannot write to destination folder.</string>
+    <string name="error_create_file">Error: Could not create file.</string>
+    <string name="error_open_stream">Error: Could not open output stream.</string>
+    <string name="photo_capture_failed">Photo capture failed.</string>
+    <string name="photo_saved">Photo Saved!</string>
+    <string name="no_destination_folder">No destination folder selected.</string>
+    <string name="flash_not_available">Flash not available on this device.</string>
+    <string name="take_photo_button">Take Photo</string>
+
+    <!-- Common Strings -->
+    <string name="cancel">Cancel</string>
+    <string name="create">Create</string>
+    <string name="delete">Delete</string>
+    <string name="unhide">Unhide</string>
+    <string name="hide">Hide</string>
+    <string name="rearrange">Rearrange</string>
+    <string name="selected">Selected</string>
+    <string name="main_folders">Main folders</string>
+    <string name="please_select_folder_first">Please select a folder first</string>
+    <string name="select_root_folder">Select Root Folder</string>
+    <string name="drag_to_reorder">Drag to Reorder</string>
+    <string name="your_folders">Your Folders</string>
+    <string name="no_root_folder_selected">No Root Folder Selected</string>
+    <string name="select_root_folder_message">Select a root folder to organize your photos</string>
+    <string name="no_folders_yet">No folders yet</string>
+    <string name="create_first_folder_hint">Tap + to create your first folder</string>
+    <string name="cd_done">Done</string>
+    <string name="cd_add_folder">Add folder</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_drag_handle">Drag handle</string>
+    <string name="cd_folder_options">Folder options</string>
+    <string name="go_to_folder">Go to folder</string>
+    <string name="cd_quick_camera">Quick Camera</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">Select Mode</string>
+    <string name="edit_mode">Edit Mode</string>
+    <string name="view_photos">View Photos</string>
+    <string name="deleting_ellipsis">Deleting...</string>
+    <string name="loading_ellipsis">Loading...</string>
+    <string name="cd_enable_select_mode">Enable select mode</string>
+    <string name="cd_refresh_photos">Refresh photos</string>
+    <string name="cd_exit_edit_mode">Exit edit mode</string>
+    <string name="cd_enter_edit_mode">Enter edit mode</string>
+    <string name="cd_collapse">Collapse</string>
+    <string name="cd_expand">Expand</string>
+    <string name="no_folder_selected">No folder selected</string>
+    <string name="camera_emoji" translatable="false">📷</string>
+    <string name="no_photos_yet_take_one">No photos yet — take one</string>
+    <string name="use_camera_ribbon">Use the camera ribbon to capture photos</string>
+    <string name="ellipsis" translatable="false">...</string>
+    <string name="no_photos_to_edit">No photos to edit</string>
+    <string name="take_some_photos_first">Take some photos first</string>
+    <string name="cd_photo_thumbnail">Photo thumbnail</string>
+    <string name="action_cannot_be_undone">This action cannot be undone</string>
+
+    <!-- Delete Folders Dialog -->
+    <string name="delete_folders_title">Delete Folders</string>
+    <string name="delete_folders_none">No folders available to delete</string>
+    <string name="delete_folders_instructions">Select folders to permanently delete from storage</string>
+    <string name="delete_folders_warning">All photos in selected folders will be permanently deleted from your device</string>
+
+    <!-- Delete Photos Dialog -->
+    <string name="delete_photos_title">Delete Photos</string>
+    <string name="photos_removed_warning">All selected photos will be permanently removed from your device</string>
+
+    <!-- Create Folder Dialog -->
+    <string name="create_new_folder_title">Create New Folder</string>
+    <string name="enter_folder_name_prompt">Enter folder name:</string>
+    <string name="folder_name_placeholder">Folder name</string>
+    <string name="folder_name_label">Folder Name</string>
+    <string name="folder_name_examples">e.g., Receipts, Travel, Family…</string>
+    <string name="enter_folder_name_error">Please enter a folder name.</string>
+
+    <!-- Unhide Folders Dialog -->
+    <string name="unhide_folders_title">Unhide Folders</string>
+    <string name="scanning_hidden_folders">Scanning for hidden folders...</string>
+    <string name="no_hidden_folders_found">No hidden folders found</string>
+    <string name="all_folders_visible">All folders are currently visible</string>
+    <string name="select_folders_restore">Select folders to restore to the main list</string>
+    <string name="folders_added_in_order">Folders will be added in the order you select them</string>
+    <string name="hidden_folders_restorable">Hidden folders can be restored using the "Unhide" option</string>
+    <string name="unhide_selected">Unhide Selected</string>
+
+    <!-- Full Screen Photo Viewer -->
+    <string name="cd_full_screen_photo">Full screen photo</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Camera Ribbon -->
+    <string name="camera_setup_failed">Camera setup failed</string>
+    <string name="camera_not_ready">Camera not ready</string>
+    <string name="error_saving_photo">Error saving photo: %1$s</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="cd_close_camera">Close camera</string>
+    <string name="flash_symbol" translatable="false">⚡</string>
+
+    <!-- MainActivity -->
+    <string name="using_existing_save2folder">Using existing Save2Folder inside the selected folder.</string>
+    <string name="photos_deleted_failed">Deleted %1$d, failed %2$d</string>
+    <string name="failed_to_delete_photos">Failed to delete photos</string>
+    <string name="folder_deleted_success">Folder deleted successfully</string>
+    <string name="failed_to_delete_folder">Failed to delete folder</string>
+    <string name="save2folder_ready">Save2Folder is ready. First folder "%1$s" added.</string>
+    <string name="setup_skipped_message">Setup skipped. You can configure it later from the app.</string>
+    <string name="removed_deleted_folder">Removed deleted folder "%1$s" from list</string>
+    <string name="removed_deleted_folders">Removed %1$d deleted folders from list</string>
+    <string name="pick_subfolder">Please pick a subfolder (not the root).</string>
+    <string name="folder_no_longer_exists">That folder no longer exists.</string>
+    <string name="install_file_manager">Please install a file manager app to browse folders.</string>
+    <string name="no_root_folder_selected_message">No root folder selected. Please select a folder first.</string>
+    <string name="select_main_directory_first">Please select a folder to serve as the main directory first.</string>
+    <string name="cannot_write_root_folder">Cannot write to the root folder. Please check its permissions.</string>
+    <string name="folder_created_selected">Folder "%1$s" created and selected.</string>
+    <string name="failed_to_create_folder">Failed to create folder. It might already exist.</string>
+    <string name="an_error_occurred">An error occurred.</string>
+    <string name="nomedia_warning">Photos saved to this folder may appear in your gallery. This is an Android system restriction.</string>
+
+    <!-- Initial Setup -->
+    <string name="permission_not_granted">Permission was not granted. Please try again.</string>
+    <string name="failed_access_selected_folder">Failed to access the selected folder.</string>
+    <string name="could_not_create_save2folder_dir">Could not create the "Save2Folder" directory.</string>
+    <string name="please_choose_dcim">Please choose the main "DCIM" folder (or the existing "Save2Folder").</string>
+    <string name="could_not_create_first_folder">Could not create your first folder.</string>
+    <string name="unexpected_error_setup">An unexpected error occurred during setup.</string>
+    <string name="choose_folder_icon">Choose Folder Icon</string>
+    <string name="choose_icon_for_folder">Choose an icon for "%1$s"</string>
+
+    <!-- Hide Folders Dialog -->
+    <string name="hide_folders_title">Hide Folders</string>
+    <string name="no_folders_available_to_hide">No folders available to hide</string>
+    <string name="select_folders_to_hide">Select folders to hide from the main list</string>
+    <string name="hide_selected">Hide Selected</string>
+
+    <!-- Setup Welcome Dialog -->
+    <string name="all_set">All set!</string>
+    <string name="welcome_to_app">Welcome to %1$s</string>
+    <string name="one_last_step">One last step</string>
+    <string name="root_folder_label">Root folder: DCIM/Save2Folder</string>
+    <string name="first_folder_label">First folder: %1$s</string>
+    <string name="setup_instructions_1">We\'ll set things up so your photos save to one place automatically. First, name your first folder.</string>
+    <string name="setup_instructions_2">We\'ll create a Save2Folder space inside your Photos (DCIM). This lets the app save and organize your pictures for you.</string>
+    <string name="creating_save2folder">Creating Save2Folder…</string>
+    <string name="start_using_app">Start using the app</string>
+    <string name="continue_button">Continue</string>
+    <string name="allow_access_photos">Allow access to Photos (DCIM)</string>
+    <string name="back">Back</string>
+    <string name="skip_for_now">Skip for now</string>
+
+    <!-- Misc -->
+    <string name="default_folder_name">My Folder</string>
+
+    <!-- Plurals -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">Delete %1$d Folder</item>
+        <item quantity="other">Delete %1$d Folders</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">Are you sure you want to permanently delete this %1$d photo?</item>
+        <item quantity="other">Are you sure you want to permanently delete these %1$d photos?</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">Deleted %1$d photo</item>
+        <item quantity="other">Deleted %1$d photos</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">Successfully deleted %1$d folder</item>
+        <item quantity="other">Successfully deleted %1$d folders</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">Failed to delete %1$d folder</item>
+        <item quantity="other">Failed to delete %1$d folders</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">Hidden %1$d folder</item>
+        <item quantity="other">Hidden %1$d folders</item>
+    </plurals>
+</resources>

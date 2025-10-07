@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity -->
+    <string name="current_folder_not_selected">Pasta atual: não selecionada</string>
+    <string name="unknown_folder">Pasta desconhecida</string>
+    <string name="error_invalid_folder">Erro: pasta inválida</string>
+    <string name="select_folder_first">Selecione primeiro uma pasta de destino.</string>
+    <string name="no_app_to_open_folder">Nenhum aplicativo encontrado para abrir a pasta.</string>
+    <string name="error_opening_folder">Erro ao abrir a pasta.</string>
+    <string name="select_folder_button">Selecionar pasta</string>
+    <string name="open_camera_button">Abrir a câmera</string>
+    <string name="open_folder_button">Abrir pasta</string>
+    <string name="how_to_use">Como usar:</string>
+    <string name="how_to_use_1">1. Toque em “Selecionar pasta” para escolher onde salvar as fotos.</string>
+    <string name="how_to_use_2">2. Toque em “Abrir a câmera” para começar a tirar fotos privadas.</string>
+    <string name="how_to_use_3">3. Toque em “Abrir pasta” para ver suas fotos salvas.</string>
+    <string name="important_nomedia">Importante: não remova o arquivo .nomedia da pasta selecionada, ou as fotos aparecerão na galeria.</string>
+
+    <!-- CameraActivity -->
+    <string name="camera_permission_required">Permissão da câmera obrigatória.</string>
+    <string name="error_write_to_folder">Erro: não é possível gravar na pasta de destino.</string>
+    <string name="error_create_file">Erro: não foi possível criar o arquivo.</string>
+    <string name="error_open_stream">Erro: não foi possível abrir o fluxo de saída.</string>
+    <string name="photo_capture_failed">Falha ao capturar a foto.</string>
+    <string name="photo_saved">Foto salva!</string>
+    <string name="no_destination_folder">Nenhuma pasta de destino selecionada.</string>
+    <string name="flash_not_available">Flash indisponível neste dispositivo.</string>
+    <string name="take_photo_button">Tirar foto</string>
+
+    <!-- Comuns -->
+    <string name="cancel">Cancelar</string>
+    <string name="create">Criar</string>
+    <string name="delete">Excluir</string>
+    <string name="unhide">Mostrar</string>
+    <string name="hide">Ocultar</string>
+    <string name="rearrange">Reorganizar</string>
+    <string name="selected">Selecionado</string>
+    <string name="main_folders">Pastas principais</string>
+    <string name="please_select_folder_first">Selecione primeiro uma pasta</string>
+    <string name="select_root_folder">Selecionar pasta raiz</string>
+    <string name="drag_to_reorder">Arraste para reorganizar</string>
+    <string name="your_folders">Suas pastas</string>
+    <string name="no_root_folder_selected">Nenhuma pasta raiz selecionada</string>
+    <string name="select_root_folder_message">Selecione uma pasta raiz para organizar suas fotos</string>
+    <string name="no_folders_yet">Ainda não há pastas</string>
+    <string name="create_first_folder_hint">Toque em + para criar sua primeira pasta</string>
+    <string name="cd_done">Concluir</string>
+    <string name="cd_add_folder">Adicionar pasta</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_drag_handle">Alça de arraste</string>
+    <string name="cd_folder_options">Opções da pasta</string>
+    <string name="go_to_folder">Abrir pasta</string>
+    <string name="cd_quick_camera">Câmera rápida</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">Modo de seleção</string>
+    <string name="edit_mode">Modo de edição</string>
+    <string name="view_photos">Ver fotos</string>
+    <string name="deleting_ellipsis">Excluindo…</string>
+    <string name="loading_ellipsis">Carregando…</string>
+    <string name="cd_enable_select_mode">Ativar modo de seleção</string>
+    <string name="cd_refresh_photos">Atualizar fotos</string>
+    <string name="cd_exit_edit_mode">Sair do modo de edição</string>
+    <string name="cd_enter_edit_mode">Entrar no modo de edição</string>
+    <string name="cd_collapse">Recolher</string>
+    <string name="cd_expand">Expandir</string>
+    <string name="no_folder_selected">Nenhuma pasta selecionada</string>
+    <string name="no_photos_yet_take_one">Ainda não há fotos — tire uma</string>
+    <string name="use_camera_ribbon">Use a faixa da câmera para capturar fotos</string>
+    <string name="no_photos_to_edit">Não há fotos para editar</string>
+    <string name="take_some_photos_first">Tire algumas fotos primeiro</string>
+    <string name="cd_photo_thumbnail">Miniatura da foto</string>
+    <string name="action_cannot_be_undone">Esta ação não pode ser desfeita</string>
+
+    <!-- Excluir pastas -->
+    <string name="delete_folders_title">Excluir pastas</string>
+    <string name="delete_folders_none">Nenhuma pasta disponível para excluir</string>
+    <string name="delete_folders_instructions">Selecione pastas para excluí-las definitivamente do armazenamento</string>
+    <string name="delete_folders_warning">Todas as fotos nas pastas selecionadas serão excluídas definitivamente do seu dispositivo</string>
+
+    <!-- Excluir fotos -->
+    <string name="delete_photos_title">Excluir fotos</string>
+    <string name="photos_removed_warning">Todas as fotos selecionadas serão excluídas definitivamente do seu dispositivo</string>
+
+    <!-- Criar pasta -->
+    <string name="create_new_folder_title">Criar nova pasta</string>
+    <string name="enter_folder_name_prompt">Digite o nome da pasta:</string>
+    <string name="folder_name_placeholder">Nome da pasta</string>
+    <string name="folder_name_label">Nome da pasta</string>
+    <string name="folder_name_examples">ex.: Recibos, Viagens, Família…</string>
+    <string name="enter_folder_name_error">Digite um nome de pasta.</string>
+
+    <!-- Mostrar (unhide) -->
+    <string name="unhide_folders_title">Mostrar pastas</string>
+    <string name="scanning_hidden_folders">Procurando pastas ocultas…</string>
+    <string name="no_hidden_folders_found">Nenhuma pasta oculta encontrada</string>
+    <string name="all_folders_visible">Todas as pastas estão visíveis</string>
+    <string name="select_folders_restore">Selecione pastas para restaurar à lista principal</string>
+    <string name="folders_added_in_order">As pastas serão adicionadas na ordem em que você selecionar</string>
+    <string name="hidden_folders_restorable">Pastas ocultas podem ser restauradas usando a opção “Mostrar”</string>
+    <string name="unhide_selected">Mostrar seleção</string>
+
+    <!-- Visualizador em tela cheia -->
+    <string name="cd_full_screen_photo">Foto em tela cheia</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">Fechar</string>
+
+    <!-- Faixa da câmera -->
+    <string name="camera_setup_failed">Falha na configuração da câmera</string>
+    <string name="camera_not_ready">Câmera não está pronta</string>
+    <string name="error_saving_photo">Erro ao salvar a foto: %1$s</string>
+    <string name="grant_permission">Conceder permissão</string>
+    <string name="cd_close_camera">Fechar câmera</string>
+
+    <!-- Mensagens MainActivity -->
+    <string name="using_existing_save2folder">Usando o Save2Folder existente dentro da pasta selecionada.</string>
+    <string name="photos_deleted_failed">Excluídas: %1$d, falhas: %2$d</string>
+    <string name="failed_to_delete_photos">Falha ao excluir fotos</string>
+    <string name="folder_deleted_success">Pasta excluída com sucesso</string>
+    <string name="failed_to_delete_folder">Falha ao excluir a pasta</string>
+    <string name="save2folder_ready">Save2Folder pronto. Primeira pasta «%1$s» adicionada.</string>
+    <string name="setup_skipped_message">Configuração ignorada. Você pode concluí-la depois no app.</string>
+    <string name="removed_deleted_folder">Pasta excluída «%1$s» removida da lista</string>
+    <string name="removed_deleted_folders">%1$d pastas excluídas removidas da lista</string>
+    <string name="pick_subfolder">Escolha uma subpasta (não a raiz).</string>
+    <string name="folder_no_longer_exists">Essa pasta não existe mais.</string>
+    <string name="install_file_manager">Instale um gerenciador de arquivos para navegar pelas pastas.</string>
+    <string name="no_root_folder_selected_message">Nenhuma pasta raiz selecionada. Selecione uma pasta primeiro.</string>
+    <string name="select_main_directory_first">Selecione primeiro uma pasta para ser o diretório principal.</string>
+    <string name="cannot_write_root_folder">Não é possível gravar na pasta raiz. Verifique as permissões.</string>
+    <string name="folder_created_selected">Pasta «%1$s» criada e selecionada.</string>
+    <string name="failed_to_create_folder">Falha ao criar a pasta. Talvez ela já exista.</string>
+    <string name="an_error_occurred">Ocorreu um erro.</string>
+    <string name="nomedia_warning">As fotos salvas nesta pasta podem aparecer na sua galeria. Isto é uma restrição do sistema Android.</string>
+
+    <!-- Configuração inicial -->
+    <string name="permission_not_granted">Permissão não concedida. Tente novamente.</string>
+    <string name="failed_access_selected_folder">Falha ao acessar a pasta selecionada.</string>
+    <string name="could_not_create_save2folder_dir">Não foi possível criar o diretório «Save2Folder».</string>
+    <string name="please_choose_dcim">Escolha a pasta principal «DCIM» (ou a «Save2Folder» existente).</string>
+    <string name="could_not_create_first_folder">Não foi possível criar sua primeira pasta.</string>
+    <string name="unexpected_error_setup">Ocorreu um erro inesperado durante a configuração.</string>
+
+    <!-- Boas-vindas -->
+    <string name="all_set">Tudo pronto!</string>
+    <string name="welcome_to_app">Bem-vindo ao %1$s</string>
+    <string name="one_last_step">Última etapa</string>
+    <string name="root_folder_label">Pasta raiz: DCIM/Save2Folder</string>
+    <string name="first_folder_label">Primeira pasta: %1$s</string>
+    <string name="setup_instructions_1">Vamos configurar para que suas fotos sejam salvas em um único lugar. Primeiro, dê um nome à sua primeira pasta.</string>
+    <string name="setup_instructions_2">Vamos criar um espaço Save2Folder em suas Fotos (DCIM). Isso permite ao app salvar e organizar suas imagens.</string>
+    <string name="creating_save2folder">Criando o Save2Folder…</string>
+    <string name="start_using_app">Começar a usar o app</string>
+    <string name="continue_button">Continuar</string>
+    <string name="allow_access_photos">Permitir acesso a Fotos (DCIM)</string>
+    <string name="back">Voltar</string>
+    <string name="skip_for_now">Pular por enquanto</string>
+    <string name="choose_folder_icon">Selecionar ícone da pasta</string>
+    <string name="choose_icon_for_folder">Escolha um ícone para “%1$s”</string>
+
+    <!-- Diversos -->
+    <string name="default_folder_name">Minha pasta</string>
+
+    <!-- Plurais -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">Excluir %1$d pasta</item>
+        <item quantity="other">Excluir %1$d pastas</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotos</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d selecionada</item>
+        <item quantity="other">%1$d selecionadas</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">Deseja excluir permanentemente esta %1$d foto?</item>
+        <item quantity="other">Deseja excluir permanentemente estas %1$d fotos?</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">%1$d foto excluída</item>
+        <item quantity="other">%1$d fotos excluídas</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">%1$d pasta excluída com sucesso</item>
+        <item quantity="other">%1$d pastas excluídas com sucesso</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">Falha ao excluir %1$d pasta</item>
+        <item quantity="other">Falha ao excluir %1$d pastas</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">%1$d pasta ocultada</item>
+        <item quantity="other">%1$d pastas ocultadas</item>
+    </plurals>
+</resources>

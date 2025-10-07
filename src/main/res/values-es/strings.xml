@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Save2Folder</string>
+
+    <!-- MainActivity -->
+    <string name="current_folder_not_selected">Carpeta actual: no seleccionada</string>
+    <string name="unknown_folder">Carpeta desconocida</string>
+    <string name="error_invalid_folder">Error: carpeta no válida</string>
+    <string name="select_folder_first">Selecciona primero una carpeta de destino.</string>
+    <string name="no_app_to_open_folder">No se encontró una aplicación para abrir la carpeta.</string>
+    <string name="error_opening_folder">Error al abrir la carpeta.</string>
+    <string name="select_folder_button">Seleccionar carpeta</string>
+    <string name="open_camera_button">Abrir cámara</string>
+    <string name="open_folder_button">Abrir carpeta</string>
+    <string name="how_to_use">Cómo usar:</string>
+    <string name="how_to_use_1">1. Toca «Seleccionar carpeta» para elegir el destino de tus fotos.</string>
+    <string name="how_to_use_2">2. Toca «Abrir cámara» para empezar a tomar fotos privadas.</string>
+    <string name="how_to_use_3">3. Toca «Abrir carpeta» para ver tus fotos guardadas.</string>
+    <string name="important_nomedia">Importante: no elimines el archivo .nomedia del folder seleccionado o las fotos serán visibles en la galería.</string>
+
+    <!-- CameraActivity -->
+    <string name="camera_permission_required">Se requiere permiso de cámara.</string>
+    <string name="error_write_to_folder">Error: no se puede escribir en la carpeta de destino.</string>
+    <string name="error_create_file">Error: no se pudo crear el archivo.</string>
+    <string name="error_open_stream">Error: no se pudo abrir el flujo de salida.</string>
+    <string name="photo_capture_failed">Error al capturar la foto.</string>
+    <string name="photo_saved">¡Foto guardada!</string>
+    <string name="no_destination_folder">No se seleccionó carpeta de destino.</string>
+    <string name="flash_not_available">El flash no está disponible en este dispositivo.</string>
+    <string name="take_photo_button">Tomar foto</string>
+
+    <!-- Comunes -->
+    <string name="cancel">Cancelar</string>
+    <string name="create">Crear</string>
+    <string name="delete">Eliminar</string>
+    <string name="unhide">Mostrar</string>
+    <string name="hide">Ocultar</string>
+    <string name="rearrange">Reordenar</string>
+    <string name="selected">Seleccionado</string>
+    <string name="main_folders">Carpetas principales</string>
+    <string name="please_select_folder_first">Selecciona primero una carpeta</string>
+    <string name="select_root_folder">Seleccionar carpeta raíz</string>
+    <string name="drag_to_reorder">Arrastra para reordenar</string>
+    <string name="your_folders">Tus carpetas</string>
+    <string name="no_root_folder_selected">No se seleccionó carpeta raíz</string>
+    <string name="select_root_folder_message">Selecciona una carpeta raíz para organizar tus fotos</string>
+    <string name="no_folders_yet">Aún no hay carpetas</string>
+    <string name="create_first_folder_hint">Toca + para crear tu primera carpeta</string>
+    <string name="cd_done">Listo</string>
+    <string name="cd_add_folder">Agregar carpeta</string>
+    <string name="cd_menu">Menú</string>
+    <string name="cd_drag_handle">Control de arrastre</string>
+    <string name="cd_folder_options">Opciones de carpeta</string>
+    <string name="go_to_folder">Ir a la carpeta</string>
+    <string name="cd_quick_camera">Cámara rápida</string>
+    <string name="thumbnail_count">(%1$d%2$s)</string>
+    <string name="select_mode">Modo de selección</string>
+    <string name="edit_mode">Modo de edición</string>
+    <string name="view_photos">Ver fotos</string>
+    <string name="deleting_ellipsis">Eliminando…</string>
+    <string name="loading_ellipsis">Cargando…</string>
+    <string name="cd_enable_select_mode">Activar modo de selección</string>
+    <string name="cd_refresh_photos">Actualizar fotos</string>
+    <string name="cd_exit_edit_mode">Salir del modo de edición</string>
+    <string name="cd_enter_edit_mode">Entrar en modo de edición</string>
+    <string name="cd_collapse">Contraer</string>
+    <string name="cd_expand">Expandir</string>
+    <string name="no_folder_selected">Ninguna carpeta seleccionada</string>
+    <string name="no_photos_yet_take_one">Aún no hay fotos — toma una</string>
+    <string name="use_camera_ribbon">Usa la cinta de cámara para capturar fotos</string>
+    <string name="no_photos_to_edit">No hay fotos para editar</string>
+    <string name="take_some_photos_first">Toma algunas fotos primero</string>
+    <string name="cd_photo_thumbnail">Miniatura de foto</string>
+    <string name="action_cannot_be_undone">Esta acción no se puede deshacer</string>
+
+    <!-- Eliminar carpetas -->
+    <string name="delete_folders_title">Eliminar carpetas</string>
+    <string name="delete_folders_none">No hay carpetas para eliminar</string>
+    <string name="delete_folders_instructions">Selecciona carpetas para eliminarlas definitivamente del almacenamiento</string>
+    <string name="delete_folders_warning">Todas las fotos de las carpetas seleccionadas se eliminarán definitivamente de tu dispositivo</string>
+
+    <!-- Eliminar fotos -->
+    <string name="delete_photos_title">Eliminar fotos</string>
+    <string name="photos_removed_warning">Todas las fotos seleccionadas se eliminarán definitivamente de tu dispositivo</string>
+
+    <!-- Crear carpeta -->
+    <string name="create_new_folder_title">Crear nueva carpeta</string>
+    <string name="enter_folder_name_prompt">Introduce el nombre de la carpeta:</string>
+    <string name="folder_name_placeholder">Nombre de la carpeta</string>
+    <string name="folder_name_label">Nombre de la carpeta</string>
+    <string name="folder_name_examples">p. ej.: Recibos, Viajes, Familia…</string>
+    <string name="enter_folder_name_error">Introduce un nombre de carpeta.</string>
+
+    <!-- Mostrar (unhide) -->
+    <string name="unhide_folders_title">Mostrar carpetas</string>
+    <string name="scanning_hidden_folders">Buscando carpetas ocultas…</string>
+    <string name="no_hidden_folders_found">No se encontraron carpetas ocultas</string>
+    <string name="all_folders_visible">Todas las carpetas están visibles</string>
+    <string name="select_folders_restore">Selecciona carpetas para restaurarlas a la lista principal</string>
+    <string name="folders_added_in_order">Las carpetas se añadirán en el orden en que las selecciones</string>
+    <string name="hidden_folders_restorable">Las carpetas ocultas pueden restaurarse con la opción «Mostrar»</string>
+    <string name="unhide_selected">Mostrar selección</string>
+
+    <!-- Visor de fotos a pantalla completa -->
+    <string name="cd_full_screen_photo">Foto a pantalla completa</string>
+    <string name="photo_index">%1$d / %2$d</string>
+    <string name="cd_close">Cerrar</string>
+
+    <!-- Cinta de cámara -->
+    <string name="camera_setup_failed">Error al configurar la cámara</string>
+    <string name="camera_not_ready">La cámara no está lista</string>
+    <string name="error_saving_photo">Error al guardar la foto: %1$s</string>
+    <string name="grant_permission">Conceder permiso</string>
+    <string name="cd_close_camera">Cerrar cámara</string>
+
+    <!-- Mensajes MainActivity -->
+    <string name="using_existing_save2folder">Usando Save2Folder existente dentro de la carpeta seleccionada.</string>
+    <string name="photos_deleted_failed">Eliminadas: %1$d, fallidas: %2$d</string>
+    <string name="failed_to_delete_photos">Error al eliminar fotos</string>
+    <string name="folder_deleted_success">Carpeta eliminada correctamente</string>
+    <string name="failed_to_delete_folder">Error al eliminar la carpeta</string>
+    <string name="save2folder_ready">Save2Folder está listo. Se agregó la primera carpeta «%1$s».</string>
+    <string name="setup_skipped_message">Configuración omitida. Puedes hacerlo más tarde desde la app.</string>
+    <string name="removed_deleted_folder">Se eliminó de la lista la carpeta «%1$s»</string>
+    <string name="removed_deleted_folders">Se eliminaron %1$d carpetas borradas de la lista</string>
+    <string name="pick_subfolder">Elige una subcarpeta (no la raíz).</string>
+    <string name="folder_no_longer_exists">Esa carpeta ya no existe.</string>
+    <string name="install_file_manager">Instala una app de gestor de archivos para explorar carpetas.</string>
+    <string name="no_root_folder_selected_message">No se seleccionó carpeta raíz. Selecciona primero una carpeta.</string>
+    <string name="select_main_directory_first">Selecciona primero una carpeta como directorio principal.</string>
+    <string name="cannot_write_root_folder">No se puede escribir en la carpeta raíz. Revisa sus permisos.</string>
+    <string name="folder_created_selected">Carpeta «%1$s» creada y seleccionada.</string>
+    <string name="failed_to_create_folder">Error al crear la carpeta. Puede que ya exista.</string>
+    <string name="an_error_occurred">Ocurrió un error.</string>
+    <string name="nomedia_warning">Las fotos guardadas en esta carpeta pueden aparecer en tu galería. Es una limitación del sistema Android.</string>
+
+    <!-- Configuración inicial -->
+    <string name="permission_not_granted">No se concedió el permiso. Inténtalo de nuevo.</string>
+    <string name="failed_access_selected_folder">Error al acceder a la carpeta seleccionada.</string>
+    <string name="could_not_create_save2folder_dir">No se pudo crear el directorio «Save2Folder».</string>
+    <string name="please_choose_dcim">Elige la carpeta principal «DCIM» (o la «Save2Folder» existente).</string>
+    <string name="could_not_create_first_folder">No se pudo crear tu primera carpeta.</string>
+    <string name="unexpected_error_setup">Ocurrió un error inesperado durante la configuración.</string>
+
+    <!-- Bienvenida -->
+    <string name="all_set">Todo listo.</string>
+    <string name="welcome_to_app">Bienvenido a %1$s</string>
+    <string name="one_last_step">Un último paso</string>
+    <string name="root_folder_label">Carpeta raíz: DCIM/Save2Folder</string>
+    <string name="first_folder_label">Primera carpeta: %1$s</string>
+    <string name="setup_instructions_1">Configuraremos todo para que tus fotos se guarden en un solo lugar. Primero, nombra tu primera carpeta.</string>
+    <string name="setup_instructions_2">Crearemos un espacio Save2Folder dentro de tus Fotos (DCIM). Esto permite a la app guardar y organizar tus imágenes.</string>
+    <string name="creating_save2folder">Creando Save2Folder…</string>
+    <string name="start_using_app">Empezar a usar la app</string>
+    <string name="continue_button">Continuar</string>
+    <string name="allow_access_photos">Permitir acceso a Fotos (DCIM)</string>
+    <string name="back">Atrás</string>
+    <string name="skip_for_now">Omitir por ahora</string>
+    <string name="choose_folder_icon">Seleccionar icono de carpeta</string>
+    <string name="choose_icon_for_folder">Selecciona un icono para “%1$s”</string>
+
+    <!-- Varios -->
+    <string name="default_folder_name">Mi carpeta</string>
+
+    <!-- Plurales -->
+    <plurals name="delete_folders_button">
+        <item quantity="one">Eliminar %1$d carpeta</item>
+        <item quantity="other">Eliminar %1$d carpetas</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotos</item>
+    </plurals>
+    <plurals name="selected_photos">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <plurals name="confirm_delete_photos">
+        <item quantity="one">¿Seguro que quieres eliminar de forma permanente esta %1$d foto?</item>
+        <item quantity="other">¿Seguro que quieres eliminar de forma permanente estas %1$d fotos?</item>
+    </plurals>
+    <plurals name="photos_deleted">
+        <item quantity="one">%1$d foto eliminada</item>
+        <item quantity="other">%1$d fotos eliminadas</item>
+    </plurals>
+    <plurals name="folders_deleted_success">
+        <item quantity="one">%1$d carpeta eliminada correctamente</item>
+        <item quantity="other">%1$d carpetas eliminadas correctamente</item>
+    </plurals>
+    <plurals name="folders_deleted_failed">
+        <item quantity="one">Error al eliminar %1$d carpeta</item>
+        <item quantity="other">Error al eliminar %1$d carpetas</item>
+    </plurals>
+    <plurals name="folders_hidden">
+        <item quantity="one">%1$d carpeta oculta</item>
+        <item quantity="other">%1$d carpetas ocultas</item>
+    </plurals>
+</resources>
